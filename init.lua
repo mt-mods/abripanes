@@ -4,5 +4,6 @@ abripanes = {}
 
 dofile(modpath .. "api.lua")
 dofile(modpath .. "nodes.lua")
+dofile(modpath .. "compatibility.lua")
 
 abripanes.init = true
